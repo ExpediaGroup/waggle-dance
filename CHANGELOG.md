@@ -1,4 +1,8 @@
 
+## [4.2.2] - TBD
+### Changed
+- Upgraded `redisson` version to `3.22.0` (was `3.21.0`) in `waggle-dance-extensions`.
+
 ## [4.2.1] - 2026-11-23
 ### Added
 Updated bundled `aws-glue-data-catalog-client` jars with three opt-in settings, all off by default:
